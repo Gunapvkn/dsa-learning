@@ -1,0 +1,8 @@
+# Ignore build output
+target/
+
+# Ignore Eclipse project files
+.classpath
+.project
+.settings/
+
